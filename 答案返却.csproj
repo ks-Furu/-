@@ -1,0 +1,40 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+
+    <!-- exe名 -->
+    <AssemblyName>答案返却</AssemblyName>
+
+
+    <Product>答案返却</Product>
+    <Company>Keio Shiki Senior High School</Company>
+    <Authors>Soichi Furukawa</Authors>
+    <Copyright>Copyright © 2026 Soichi Furukawa</Copyright>
+
+    <!-- バージョン系 -->
+    <!-- 製品バージョン相当（AssemblyInformationalVersion） -->
+    <Version>2.4.1</Version>
+
+    <!-- アセンブリ バージョン（強名や参照に関係） -->
+    <AssemblyVersion>2.4.1.0</AssemblyVersion>
+
+    <!-- ファイル バージョン（プロパティ詳細の File version） -->
+    <FileVersion>2.4.1.0</FileVersion>
+
+    <!-- 明示したい場合（Detailsの Product version に効きやすい） -->
+    <InformationalVersion>2.4.1</InformationalVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CsvHelper" Version="33.1.0" />
+    <PackageReference Include="MailKit" Version="4.15.0" />
+    <PackageReference Include="PDFsharp-gdi" Version="6.2.4" />
+  </ItemGroup>
+
+</Project>
